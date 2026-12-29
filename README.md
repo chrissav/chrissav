@@ -6,13 +6,15 @@
 
 ## 🚀 About Me
 
-I'm a **platform engineer** with roots in SRE and DevOps. I'm passionate about infrastructure that scales and platforms that developers actually enjoy using. I specialize in container orchestration, cloud architecture, and automation, with a focus on collaboration and integration between dev and platform teams.
+I'm a **platform engineer** with roots in SRE and DevOps, now working where **AI, product security, and developer experience** meet. I like building infrastructure that scales and platforms that developers enjoy using.
+
+My background is in container orchestration, cloud architecture, and automation. I do my best work in close collaboration with the teams who use what I build.
 
 ## 💼 Current Role
 
-🏢 **Senior Platform Engineer @ NVIDIA** (Product Security)
+🏢 **Senior Platform Engineer @ NVIDIA** (AI Enablement and Process)
 
-🎯 **Focus**: Building secure, reliable infrastructure and internal platforms that enable teams to ship with confidence.
+🎯 **Focus**: Building secure, reliable product security platforms and enabling teams to adopt AI and ship with confidence.
 
 🌍 **Impact**: Supporting researchers and developers worldwide with tooling and infrastructure that power innovation.
 
